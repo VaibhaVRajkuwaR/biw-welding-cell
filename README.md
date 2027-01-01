@@ -1,5 +1,7 @@
 # BIW Side-Body Welding Cell
 
+![Welding cell demo, 8x speed](docs/demo.gif)
+
 Two-robot car body welding simulation using ROS 2 Jazzy, MoveIt 2,
 Gazebo Harmonic and Python.
 
